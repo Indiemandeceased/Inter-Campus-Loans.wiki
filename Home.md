@@ -43,6 +43,7 @@ Two other buttons on the form but currently unavailable are Register and Log in.
 As each button is pressed a new form will take the place of the Welcome form. Pressing Exit from any form opened that isn't the Welcome Form will take a User back to the Welcome page. It is only from this page that the application can be exited.
 
 1. Heritage Button
+![](https://github.com/Indiemandeceased/Inter-Campus-Loans/blob/master/Heritage%20Page.png)
 Clicking this button will bring up a new form which will, after a short pause, load the familiar Heritage On-line catalogue screen. This works like any other browser screen; note however that the normal 'Back', 'Refresh' and 'Exit' buttons are not included in the browser page but instead are avaialble above it on the right hand side of the page. To help these have been labelled as 'Browser Buttons' 
 At the top of the page but on the left-hand side there is also an exit button, this will take a user back to the Welcome form from where the application can be exited.
 
