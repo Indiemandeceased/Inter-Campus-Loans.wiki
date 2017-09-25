@@ -2,8 +2,10 @@ Welcome to the Inter-Campus-Loans wiki!
 
 # Welcome to version number: 1.9.17.0 This is an alpha version.
 This is and will remian a work in progress so, please be patient - you may find things don't quite work out, or don't quite work as expected; if this is the case please contact me at the follwoing address and I will try to help:
-Email: christopher.willson@riseholme.ac.uk
-Telephone: 01522 895310
+
+# Request Help
+*  Email: christopher.willson@riseholme.ac.uk
+*  Telephone: 01522 895310
 
 ## About
 This form was writtena in VB.Net and will work on all Windows based Operating Systems. It requires Microsoft .NET Framework 4.6.1; SQL Server 2012 Express & SQL Server 2012 Express LocalDB.
@@ -25,7 +27,50 @@ The form opens with a Welcome page which gives the user a number of options. Be 
 
 The Welcome page looks like this:
 
-![Welocme Page] (H:\Coding\Instructionals\Inter-Campus Loan User Form\ Welcome Page.png)
+![](H:\Coding\Instructionals\Inter-Campus Loan User Form\ Welcome Page.png )
+
+
+There are (currently) five buttons available to choose from. They are as follows:
+
+* View Heritage - Use this button to navigate to the Heritage Online Search page. Particularly useful if more information is required about a specific request, for instance, availability of stock.
+* Request Help - this will bring you here, whcih I hope you've intended by being here :-)
+* Submit New Request - this will record details of new request and at present will save that information to the database, whcih is then viewable by all users. Eventually much more functionality will be added to this menu, including the ability to notify relevant members of the team of the request, as previously pointed out this is work in the pipe line and will become available with each new revised release.
+* View Previous Requests - this will enable a user to view already stored information on the database and edit or update that data.
+* Exit Application - Does exactly what you would expect!
+
+Two other buttons on the form but currently unavailable are Register and Log in. These will becoem avaialble in the next released revision and will be the next step towards the notification functionality.
+
+As each button is pressed a new form will take the place of the Welcome form. Pressing Exit from any form opened that isn't the Welcome Form will take a User back to the Welcome page. It is only from this page that the application can be exited.
+
+1. Heritage Button
+Clicking this button will bring up a new form which will, after a short pause, load the familiar Heritage On-line catalogue screen. This works like any other browser screen; note however that the normal 'Back', 'Refresh' and 'Exit' buttons are not included in the browser page but instead are avaialble above it on the right hand side of the page. To help these have been labelled as 'Browser Buttons' 
+At the top of the page but on the left-hand side there is also an exit button, this will take a user back to the Welcome form from where the application can be exited.
+
+2. Request Help Button
+This form works in exactly the same way as the Heritage button but replaces the Heritage site with this Wiki page.
+Contact details to request help can be found at the top of this page under contacts.
+Again, included in this form is an Exit button which will return a User to the Welcome screen.
+
+3. Submit New Request & View Previous Requests
+These forms are for all intents and purposes identical. A User should however get into the habit of using the correct button for the correct purpose. Although it is possible to click 'View Previous Request' and then add a new request to the database this is not advised as the 'Submit New Request' button will continue to change and evlove over time with added functionality whcih will not be available from the 'View Previous Requests' button.
+
+When a user clicks on either button they are greeted by a seemingly blank form with a number of buttons at the top.
+With _every_ use of the form a user must click the Load Data button. Until this is done the connection to the database via SQl Server is not instigated. Once clickedm, a User is then able to utilise various buttons to edit, update or create a New Request.
+
+Clicking the New Request button from within the 'Previous Request Form' will redirect a User to the 'New Request' form.
+
+Clicking the Update  button from within the 'Previous Request Form' will allow a user to edit the chosen data line from the displayed database. Once the User has made the changes required the 'Commit' button should be pressed and the changes will be saved. A message box will display to inform the User that the changes were succesful.
+
+To display the changes made to the database, the User shoul click the Load Data button again and the change will now be displayed in the database.
+
+
+
+
+
+
+
+
+
 
 
 
