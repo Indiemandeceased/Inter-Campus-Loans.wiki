@@ -52,6 +52,7 @@ Contact details to request help can be found at the top of this page under conta
 Again, included in this form is an Exit button which will return a User to the Welcome screen.
 
 3. Submit New Request & View Previous Requests
+![](https://github.com/Indiemandeceased/Inter-Campus-Loans/blob/master/Previous%20Requests%20Page.png)
 These forms are for all intents and purposes identical. A User should however get into the habit of using the correct button for the correct purpose. Although it is possible to click 'View Previous Request' and then add a new request to the database this is not advised as the 'Submit New Request' button will continue to change and evlove over time with added functionality whcih will not be available from the 'View Previous Requests' button.
 
 When a user clicks on either button they are greeted by a seemingly blank form with a number of buttons at the top.
