@@ -27,7 +27,7 @@ The form opens with a Welcome page which gives the user a number of options. Be 
 
 The Welcome page looks like this:
 
-![](H:\Coding\Instructionals\Inter-Campus Loan User Form\ Welcome Page.png )
+![](https://github.com/Indiemandeceased/Inter-Campus-Loans/blob/master/Welcome%20Page.png )
 
 
 There are (currently) five buttons available to choose from. They are as follows:
