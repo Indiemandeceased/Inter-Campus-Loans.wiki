@@ -1,5 +1,7 @@
 Welcome to the Inter-Campus-Loans wiki!
 
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons Licence" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+
 # Welcome to version number: 1.9.17.0 This is an alpha version.
 This is and will remian a work in progress so, please be patient - you may find things don't quite work out, or don't quite work as expected; if this is the case please contact me at the following address and I will try to help:
 
